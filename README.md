@@ -4,6 +4,9 @@ WasteWise-AI is a food-inventory management dashboard for tracking manually
 managed stock, reviewing historical inventory snapshots, and surfacing clearly
 labeled expiry and discount guidance.
 
+<img width="1282" height="891" alt="image" src="https://github.com/user-attachments/assets/ff0be764-f292-482f-9fc5-67a394a963cb" />
+
+
 ## Objectives
 
 - Help users manage their own inventory while keeping imported historical
